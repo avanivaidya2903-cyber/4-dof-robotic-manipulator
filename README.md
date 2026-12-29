@@ -59,4 +59,19 @@ Physical manipulator constructed and forward kinematics implemented. Inverse kin
 
 ## Prototype Gallery
 
-\<table>   \<tr>     \<td align="center">       \<img src="manipulator-view-1.jpeg" width="220">       \<br>Front View     \</td>     \<td align="center">       \<img src="manipulator-view-2.jpeg" width="220">       \<br>Rear View     \</td>     \<td align="center">       \<img src="manipulator-view-3.jpeg" width="220">       \<br>Side View     \</td>   \</tr> \</table>
+<table>
+  <tr>
+    <td align="center">
+      <img src="manipulator-view-1.jpeg" width="220">
+      <p>Front View</p>
+    </td>
+    <td align="center">
+      <img src="manipulator-view-2.jpeg" width="220">
+      <p>Rear View</p>
+    </td>
+    <td align="center">
+      <img src="manipulator-view-3.jpeg" width="220">
+      <p>Side View</p>
+    </td>
+  </tr>
+</table>
