@@ -1,5 +1,4 @@
 # 4-dof-robotic-manipulator
-# 4-DOF Robotic Manipulator
 
 ## Project Overview
 
