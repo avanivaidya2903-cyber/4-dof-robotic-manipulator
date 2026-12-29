@@ -56,15 +56,7 @@ Physical manipulator constructed and forward kinematics implemented. Inverse kin
 - Implement reliable position-based movement.
 - Develop a graphical user interface for controlling the manipulator.
 - Improve movement accuracy and repeatability.
+
 ## Prototype Gallery
 
-The following images showcase the assembled 4-DOF robotic manipulator from different viewing angles.
-
-### View 1
-![Manipulator View 1](manipulator-view-1.jpeg)
-
-### View 2
-![Manipulator View 2](manipulator-view-2.jpeg)
-
-### View 3
-![Manipulator View 3](manipulator-view-3.jpeg)
+\<table>   \<tr>     \<td align="center">       \<img src="manipulator-view-1.jpeg" width="220">       \<br>Front View     \</td>     \<td align="center">       \<img src="manipulator-view-2.jpeg" width="220">       \<br>Rear View     \</td>     \<td align="center">       \<img src="manipulator-view-3.jpeg" width="220">       \<br>Side View     \</td>   \</tr> \</table>
